@@ -1,14 +1,14 @@
 # Google AI Mode Scraper
 
-[![Google AI Mode scraper by cloro](https://github.com/cloro-dev/google-ai-mode-scraper/blob/main/aimode-scraper-hero-image.png)](https://cloro.dev/ai-mode/?utm_source=github)
+[![Google AI Mode scraper by cloro](https://github.com/cloro-dev/google-ai-mode-scraper/blob/main/aimode-scraper-hero-image.png)](https://cloro.com/ai-mode/?utm_source=github)
 
-[![cloro](https://img.shields.io/badge/Powered%20by-cloro-blue?style=for-the-badge)](https://cloro.dev/)
+[![cloro](https://img.shields.io/badge/Powered%20by-cloro-blue?style=for-the-badge)](https://cloro.com/)
 
-The [Google AI Mode scraper](https://cloro.dev/ai-mode/?utm_source=github) by cloro is an API that returns Google AI Mode results as structured JSON: the full text and markdown, cited sources, citation pills, place cards, shopping data and ads. One POST request, no browser to run.
+The [Google AI Mode scraper](https://cloro.com/ai-mode/?utm_source=github) by cloro is an API that returns Google AI Mode results as structured JSON: the full text and markdown, cited sources, citation pills, place cards, shopping data and ads. One POST request, no browser to run.
 
 ## How do you scrape Google AI Mode results?
 
-1. Get an API key at [cloro.dev](https://cloro.dev/?utm_source=github&utm_medium=readme).
+1. Get an API key at [cloro.com](https://cloro.com/?utm_source=github&utm_medium=readme).
 2. POST a prompt to `https://api.cloro.dev/v1/monitor/aimode`.
 3. Read `result.text`, `result.sources[]` and `result.citationPills[]` from the JSON.
 
@@ -46,7 +46,7 @@ curl -X POST https://api.cloro.dev/v1/monitor/aimode \
   -d '{"prompt": "best coffee shops in downtown Austin", "country": "US"}'
 ```
 
-Node.js and async/webhook examples are in the [endpoint documentation](https://cloro.dev/docs/api-reference/endpoint/monitor-aimode).
+Node.js and async/webhook examples are in the [endpoint documentation](https://cloro.com/docs/api-reference/endpoint/monitor-aimode).
 
 ### Request parameters
 
@@ -98,7 +98,7 @@ Alongside `text` and `markdown`:
 
 Shopping cards and inline products carry a `productResultToken`. Send it to `POST /v1/monitor/google/product` within five minutes for the merchant offers.
 
-Full field-level schemas: [citation pills](https://cloro.dev/docs/api-reference/endpoint/aimode/citation-pills), [sources](https://cloro.dev/docs/api-reference/endpoint/aimode/sources), and the [endpoint reference](https://cloro.dev/docs/api-reference/endpoint/monitor-aimode).
+Full field-level schemas: [citation pills](https://cloro.com/docs/api-reference/endpoint/aimode/citation-pills), [sources](https://cloro.com/docs/api-reference/endpoint/aimode/sources), and the [endpoint reference](https://cloro.com/docs/api-reference/endpoint/monitor-aimode).
 
 ## Use cases
 
@@ -115,7 +115,7 @@ cloro returns publicly visible search results, the same page a signed-out user s
 
 ### How is AI Mode different from AI Overview?
 
-They are different content systems on the same SERP. Measured across 1.3 million AI Mode citations, the two cite the same URLs only 13.7% of the time, so scraping one tells you little about the other. See the [AI Overview scraper](https://cloro.dev/ai-overview/) for that surface.
+They are different content systems on the same SERP. Measured across 1.3 million AI Mode citations, the two cite the same URLs only 13.7% of the time, so scraping one tells you little about the other. See the [AI Overview scraper](https://cloro.com/ai-overview/) for that surface.
 
 ### Can you get the queries behind an AI Mode answer?
 
@@ -123,7 +123,7 @@ No. The AI Mode response has no field for the searches Google ran behind the ans
 
 ### What is the recommended timeout?
 
-At least 5 minutes (300 seconds), because cloro retries failed attempts server-side before it answers ([retries and cancellation](https://cloro.dev/docs/guides/error-handling#retries-and-cancellation)). Use the async endpoint for batch workloads.
+At least 5 minutes (300 seconds), because cloro retries failed attempts server-side before it answers ([retries and cancellation](https://cloro.com/docs/guides/error-handling#retries-and-cancellation)). Use the async endpoint for batch workloads.
 
 ### Does the API support geo-targeting?
 
@@ -131,13 +131,13 @@ Yes. `country` for national results, or `location` and `uule` for city-level pre
 
 ## Learn more
 
-- **Endpoint reference:** [cloro.dev/docs](https://cloro.dev/docs/api-reference/endpoint/monitor-aimode)
-- **Product page:** [cloro.dev/ai-mode](https://cloro.dev/ai-mode/)
+- **Endpoint reference:** [cloro.com/docs](https://cloro.com/docs/api-reference/endpoint/monitor-aimode)
+- **Product page:** [cloro.com/ai-mode](https://cloro.com/ai-mode/)
 
 ## Other cloro scrapers
 
-[AI Overview](https://cloro.dev/ai-overview/) · [Bing AI Mode](https://cloro.dev/bing-ai-mode/) · [Bing Search](https://cloro.dev/bing-search-api/) · [ChatGPT](https://cloro.dev/chatgpt/) · [Gemini](https://cloro.dev/gemini/) · [Google Search](https://cloro.dev/google-search/) · [Google News](https://cloro.dev/google-news/) · [Meta AI](https://cloro.dev/meta-ai/)
+[AI Overview](https://cloro.com/ai-overview/) · [Bing AI Mode](https://cloro.com/bing-ai-mode/) · [Bing Search](https://cloro.com/bing-search-api/) · [ChatGPT](https://cloro.com/chatgpt/) · [Gemini](https://cloro.com/gemini/) · [Google Search](https://cloro.com/google-search/) · [Google News](https://cloro.com/google-news/) · [Meta AI](https://cloro.com/meta-ai/)
 
 ## Contact us
 
-Questions or support: [ask the docs AI assistant](https://cloro.dev/docs/?assistant).
+Questions or support: [ask the docs AI assistant](https://cloro.com/docs/?assistant).
